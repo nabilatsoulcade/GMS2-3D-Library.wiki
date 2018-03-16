@@ -2,7 +2,7 @@
 Initializes 3D functionality with all the settings for the bundled functions as arguments
 
 ### Description
-This function calls all the relevant functions for forcing 3D rendering, plus it has all the arguments for these functions in it.
+This function calls all the relevant functions for forcing 3D rendering, with arguments to control how things are rendered.
 
 ### Syntax:
 `render_3d_init_ext(zwrite,ztest,cullmode,alphatest)`
